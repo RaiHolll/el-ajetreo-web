@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="El Ajetreo: sabor casero al ritmo de tu día. Desayunos, meriendas, dulces y bandejas por encargo.">
+  <title>El Ajetreo | Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="pulse-dot"></span>
+    <span>HECHO EN CASA · PREPARADO CON CARIÑO · LLEVADO HASTA TU PUERTA</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="El Ajetreo, inicio">
+      <img
+  class="brand-logo"
+  src="assets/images/c88f39b2-1ab1-4d21-bfa3-85644663b3b8.png"
+  alt="El Ajetreo">
+      <span class="brand-copy"><strong>EL AJETREO</strong><small>SABOR EN MOVIMIENTO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#combos">Combos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="cart-trigger" id="open-cart" type="button" aria-label="Abrir pedido">
+      <span class="cart-icon" aria-hidden="true">＋</span>
+      <span class="cart-trigger-label">Mi pedido</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> TU ANTOJO TIENE DIRECCIÓN</p>
+        <h1>EL DÍA VA<br><em>MEJOR</em> CON<br>ALGO RICO.</h1>
+        <p class="hero-description">Desayunos, meriendas y antojos caseros. Tú eliges, nosotros nos ponemos en movimiento.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">EXPLORAR MENÚ <span>↘</span></a>
+          <a class="text-link" href="#combos">Ver combos para compartir <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-icon">✳</div>
+          <p><strong>CASERO DE VERDAD</strong><br><span>Preparado para disfrutar.</span></p>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración de una bolsa de comida para llevar">
+        <div class="hero-sticker sticker-top">BUEN<br>SABOR<br>EN RUTA</div>
+        <div class="hero-sun"></div>
+       <img
+  class="hero-logo-image"
+  src="assets/images/el_ajetreo_logo_circular.png"
+  alt="El Ajetreo: sabor casero al ritmo de tu día"
+>
+        <div class="hero-snack snack-one"><img src="assets/emojis/burger.svg" alt="Croqueta"></div>
+        <div class="hero-snack snack-two"><img src="assets/emojis/croissant.svg" alt="Sándwich"></div>
+        <div class="hero-snack snack-three"><img src="assets/emojis/coffee 2.svg" alt="Bebida"></div>
+        <div class="hero-sticker sticker-bottom">DEL SARTÉN<br>A TU PUERTA</div>
+        <div class="speed-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="hero-bottomline"><span>DESAYUNOS</span><b>✳</b><span>MERIENDAS</span><b>✳</b><span>ANTOJOS</span><b>✳</b><span>ENCARGOS</span></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">BUENO, BONITO Y BIEN RESUELTO</p>
+          <h2>EL MENÚ DEL<br><em>AJETREO.</em></h2>
+        </div>
+        <p class="section-intro">Elige tus favoritos y arma tu pedido. Los precios y la disponibilidad se confirman directamente por WhatsApp.</p>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="accordion-actions">
+          <button class="accordion-link" id="expand-all" type="button">Abrir todo</button>
+          <span aria-hidden="true">·</span>
+          <button class="accordion-link" id="collapse-all" type="button">Cerrar todo</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="menu-search" type="search" placeholder="Buscar en el menú…" aria-label="Buscar productos">
+        </label>
+      </div>
+
+      <div class="menu-accordion" id="menu-accordion" aria-live="polite"></div>
+      <p class="menu-note"><span>✳</span> La disponibilidad puede variar según la producción del día. Los encargos por cantidad requieren coordinación previa.</p>
+    </section>
+
+    <section class="combo-feature" id="combos">
+      <div class="combo-feature-inner">
+        <div class="combo-visual">
+          <div class="combo-circle circle-back"></div>
+          <div class="combo-circle circle-front"></div>
+          <div class="combo-food food-a"><img src="assets/emojis/cupcake-svgrepo-com.svg" alt="Croqueta"></div>
+          <div class="combo-food food-b"><img src="assets/emojis/macaron-svgrepo-com.svg" alt="Sándwich"></div>
+          <div class="combo-food food-c"><img src="assets/emojis/doughnut-svgrepo-com.svg" alt="Galleta"></div>
+          <div class="combo-food food-d"><img src="assets/emojis/tiramisu-svgrepo-com.svg" alt="Bocadillo"></div>
+          <div class="combo-label">PARA<br>COMPARTIR<br><b></b></div>
+        </div>
+        <div class="combo-copy">
+          <p class="eyebrow">MÁS GENTE, MÁS SABOR</p>
+          <h2>EL PLAN<br>SE PONE<br><em>BUENO.</em></h2>
+          <p>¿Visita en casa, reunión de trabajo o desayuno para huéspedes? Tenemos bandejas y paquetes por encargo para resolver sin complicaciones.</p>
+          <a class="button button-dark" href="#menu" data-show-combos>VER COMBOS <span>↗</span></a>
+          <small>*Recomendamos reservar con 12–24 horas de antelación, sujeto a disponibilidad.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section section-wrap">
+      <div class="section-heading compact-heading">
+        <div><p class="eyebrow dark-eyebrow">SIN VUELTAS</p><h2>ASÍ DE FÁCIL<br><em>ES EL AJETREO.</em></h2></div>
+        <p class="section-intro">Pedir algo rico no debería quitarte tiempo. Lo hacemos sencillo desde el primer mensaje.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">☷</div><h3>ELIGE</h3><p>Explora el menú y añade tus favoritos al pedido.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">✆</div><h3>CONFIRMA</h3><p>Envíanos tu selección por WhatsApp. Confirmamos precio, disponibilidad y entrega.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">➜</div><h3>DISFRUTA</h3><p>Preparamos tu pedido y coordinamos cómo llevarlo hasta ti.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="nosotros">
+      <div class="about-pattern" aria-hidden="true">AJ</div>
+      <div class="about-content">
+        <p class="eyebrow">NO ES SOLO COMIDA. ES RESOLVERTE EL DÍA.</p>
+        <h2>EL RITMO ES TUYO.<br><em>EL ANTOJO, NUESTRO.</em></h2>
+        <p>En El Ajetreo creemos en el sabor casero, en las cosas bien hechas y en esos pequeños gustos que mejoran cualquier jornada. Preparamos opciones para tu desayuno, tu merienda o para compartir con los tuyos.</p>
+        <div class="about-social">
+  <a class="button button-primary" href="https://chat.whatsapp.com/CODIGO_DEL_GRUPO" target="_blank" rel="noopener noreferrer">
+    ÚNETE AL GRUPO DE WHATSAPP <span>↗</span>
+  </a>
+  <div class="social-links">
+    <a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://facebook.com/TU_PAGINA" target="_blank" rel="noopener noreferrer">Facebook</a>
+     </div>
+</div>
+        <span class="about-signature">SABOR CASERO AL RITMO DE TU DÍA <b></b></span>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contacto">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow dark-eyebrow">¿QUÉ SE TE ANTOJA HOY?</p>
+          <h2>VAMOS A<br><em>RESOLVERLO.</em></h2>
+          <p>Arma tu pedido en el menú y envíanoslo. Te responderemos para confirmar los detalles.</p>
+        </div>
+        <a class="button button-primary contact-button" href="#menu">ARMAR MI PEDIDO <span>↗</span></a>
+        <div class="contact-spark">✳</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+      <a class="brand footer-brand" href="#inicio">
+          <img
+    class="brand-logo"
+    src="assets/images/c88f39b2-1ab1-4d21-bfa3-85644663b3b8.png"
+    alt="El Ajetreo"><span class="brand-copy"><strong>EL AJETREO</strong><small>SABOR EN MOVIMIENTO</small></span></a>
+    <p>Sabor casero al ritmo de tu día.</p>
+    <div class="footer-links"><a href="#menu">Menú</a><a href="#combos">Combos</a><a href="#contacto">Contacto</a></div>
+    <small class="copyright">© <span id="current-year"></span> El Ajetreo </small>
+  </footer>
+
+  <button class="floating-order" id="floating-order" type="button"><span>＋</span> MI PEDIDO <b id="floating-count">0</b></button>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow dark-eyebrow">YA CASI ESTÁ</p><h2 id="cart-title">TU PEDIDO<span>.</span></h2></div><button class="close-cart" id="close-cart" type="button" aria-label="Cerrar pedido">×</button></div>
+    <div class="cart-items" id="cart-items"><div class="empty-cart"><span>＋</span><h3>Tu pedido está vacío</h3><p>Agrega algo rico desde el menú y aparecerá aquí.</p></div></div>
+    <div class="cart-form">
+      <label for="customer-area">Zona o dirección de entrega <span>(requerido)</span></label>
+      <input id="customer-area" type="text" placeholder="Ej. reparto, calle y número">
+      <label for="customer-notes">Notas del pedido <span>(opcional)</span></label>
+      <textarea id="customer-notes" rows="2" placeholder="Indicaciones, sabores, horario preferido…"></textarea>
+      <div class="cart-total"><span>Total</span><strong id="cart-total">—</strong></div>
+      <p class="cart-price-note">Los precios y el costo de envío se confirman por WhatsApp antes de preparar el pedido.</p>
+      <button class="button button-primary send-order" id="send-order" type="button">ENVIAR PEDIDO POR WHATSAPP <span>↗</span></button>
+      <button class="clear-cart" id="clear-cart" type="button">Vaciar pedido</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
