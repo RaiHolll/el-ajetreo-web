@@ -10,6 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/images/el-ajetreo-logo-192x192.png">
+
+<meta property="og:title" content="El Ajetreo | Sabor casero al ritmo de tu día">
+<meta property="og:description" content="Desayunos, meriendas, dulces y bandejas por encargo.">
+<meta property="og:type" content="website">
+
 </head>
 <body>
   <div class="announcement-bar">
@@ -65,7 +72,7 @@
 >
         <div class="hero-snack snack-one"><img src="assets/emojis/burger.svg" alt="Croqueta"></div>
         <div class="hero-snack snack-two"><img src="assets/emojis/croissant.svg" alt="Sándwich"></div>
-        <div class="hero-snack snack-three"><img src="assets/emojis/coffee 2.svg" alt="Bebida"></div>
+        <div class="hero-snack snack-three"><img src="assets/emojis/coffee2.svg" alt="Bebida"></div>
         <div class="hero-sticker sticker-bottom">DEL SARTÉN<br>A TU PUERTA</div>
         <div class="speed-lines" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
@@ -137,7 +144,7 @@
         <h2>EL RITMO ES TUYO.<br><em>EL ANTOJO, NUESTRO.</em></h2>
         <p>En El Ajetreo creemos en el sabor casero, en las cosas bien hechas y en esos pequeños gustos que mejoran cualquier jornada. Preparamos opciones para tu desayuno, tu merienda o para compartir con los tuyos.</p>
         <div class="about-social">
-  <a class="button button-primary" href="https://chat.whatsapp.com/CODIGO_DEL_GRUPO" target="_blank" rel="noopener noreferrer">
+  <a class="button button-primary" href="https://chat.whatsapp.com/Ehai4LYtHYZESIJih1OfbE?s=sh&p=i&iam=2" target="_blank" rel="noopener noreferrer">
     ÚNETE AL GRUPO DE WHATSAPP <span>↗</span>
   </a>
   <div class="social-links">
@@ -203,5 +210,10 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+  }
+</script>
 </body>
 </html>

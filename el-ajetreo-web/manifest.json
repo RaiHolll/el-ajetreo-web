@@ -1,0 +1,14 @@
+{
+  "name": "El Ajetreo",
+  "short_name": "El Ajetreo",
+  "description": "Sabor casero al ritmo de tu día",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    { "src": "assets/images/el-ajetreo-logo-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/images/el-ajetreo-logo-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
