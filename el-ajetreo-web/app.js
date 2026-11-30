@@ -354,5 +354,23 @@ document.querySelectorAll(".main-nav a").forEach((link) => link.addEventListener
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeCart(); });
 document.getElementById("current-year").textContent = new Date().getFullYear();
 
+function updateHours() {
+  const items = [...document.querySelectorAll("#hours-list li")];
+  const status = document.getElementById("open-status");
+  if (!items.length || !status) return;
+  const now = new Date();
+  const today = now.getDay();
+  const minutes = now.getHours() * 60 + now.getMinutes();
+  const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+
+  items.forEach((li) => li.classList.toggle("today", Number(li.dataset.day) === today));
+
+  const li = items.find((item) => Number(item.dataset.day) === today);
+  const isOpen = li && li.dataset.open && minutes >= toMin(li.dataset.open) && minutes < toMin(li.dataset.close);
+  status.textContent = isOpen ? "● Abierto ahora" : "● Cerrado ahora";
+  status.className = `hours-status ${isOpen ? "open" : "closed"}`;
+}
+updateHours();
+
 renderProducts();
 updateCart();

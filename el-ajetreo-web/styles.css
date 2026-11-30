@@ -266,3 +266,17 @@ button { cursor: pointer; }
 
 .cart-total { display:flex; justify-content:space-between; align-items:baseline; margin:0 0 12px; padding:10px 0; border-top:1px solid var(--line); font-size:12px; }
 .cart-total strong { font-family:var(--display); font-size:24px; }
+
+/* HORARIOS */
+.hours-card { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:48px; background:var(--cream); border:1px solid var(--line); }
+.hours-intro p:not(.eyebrow):not(.hours-status) { margin:0 0 24px; color:var(--muted); font-size:14px; }
+.hours-status { margin:14px 0 18px; font-weight:800; font-size:12px; letter-spacing:.5px; }
+.hours-status.open { color:#2f7d32; }
+.hours-status.closed { color:#a33a2a; }
+.hours-list { margin:0; padding:0; list-style:none; background:#fff; border:1px solid var(--ink); }
+.hours-list li { display:flex; justify-content:space-between; gap:16px; padding:14px 20px; border-bottom:1px solid var(--line); font-size:14px; }
+.hours-list li:last-child { border-bottom:0; }
+.hours-list li.today { background:var(--mustard); font-weight:800; }
+@media (max-width:800px) {
+  .hours-card { grid-template-columns:1fr; padding:28px 20px; gap:28px; }
+}

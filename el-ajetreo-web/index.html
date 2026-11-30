@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171717">
   <meta name="description" content="El Ajetreo: sabor casero al ritmo de tu día. Desayunos, meriendas, dulces y bandejas por encargo.">
-  <title>El Ajetreo | Web</title>
+  <title>El Ajetreo | Sabor casero al ritmo de tu día</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@
       <a href="#menu">Menú</a>
       <a href="#combos">Combos</a>
       <a href="#nosotros">Nosotros</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#horarios">Horarios</a>
     </nav>
     <button class="cart-trigger" id="open-cart" type="button" aria-label="Abrir pedido">
       <span class="cart-icon" aria-hidden="true">＋</span>
@@ -149,17 +149,27 @@
       </div>
     </section>
 
-    <section class="contact-section section-wrap" id="contacto">
-      <div class="contact-card">
-        <div>
-          <p class="eyebrow dark-eyebrow">¿QUÉ SE TE ANTOJA HOY?</p>
-          <h2>VAMOS A<br><em>RESOLVERLO.</em></h2>
-          <p>Arma tu pedido en el menú y envíanoslo. Te responderemos para confirmar los detalles.</p>
-        </div>
-        <a class="button button-primary contact-button" href="#menu">ARMAR MI PEDIDO <span>↗</span></a>
-        <div class="contact-spark">✳</div>
-      </div>
-    </section>
+  <section class="hours-section section-wrap" id="horarios">
+  <div class="hours-card">
+    <div class="hours-intro">
+      <p class="eyebrow dark-eyebrow">¿CUÁNDO PUEDES VENIR?</p>
+      <h2>NUESTRO<br><em>HORARIO.</em></h2>
+      <p class="hours-status" id="open-status"></p>
+      <p>Los pedidos por encargo se coordinan con antelación. En días festivos el horario puede variar.</p>
+      <a class="button button-primary" href="#menu">ARMAR MI PEDIDO <span>↗</span></a>
+    </div>
+
+    <ul class="hours-list" id="hours-list">
+      <li data-day="1" data-open="08:00" data-close="18:00"><span>Lunes</span><strong>8:00 am – 6:00 pm</strong></li>
+      <li data-day="2" data-open="08:00" data-close="18:00"><span>Martes</span><strong>8:00 am – 6:00 pm</strong></li>
+      <li data-day="3" data-open="08:00" data-close="18:00"><span>Miércoles</span><strong>8:00 am – 6:00 pm</strong></li>
+      <li data-day="4" data-open="08:00" data-close="18:00"><span>Jueves</span><strong>8:00 am – 6:00 pm</strong></li>
+      <li data-day="5" data-open="08:00" data-close="18:00"><span>Viernes</span><strong>8:00 am – 6:00 pm</strong></li>
+      <li data-day="6" data-open="09:00" data-close="14:00"><span>Sábado</span><strong>9:00 am – 2:00 pm</strong></li>
+      <li data-day="0"><span>Domingo</span><strong>Cerrado</strong></li>
+    </ul>
+  </div>
+</section>
   </main>
 
   <footer class="site-footer">
@@ -169,7 +179,7 @@
     src="assets/images/c88f39b2-1ab1-4d21-bfa3-85644663b3b8.png"
     alt="El Ajetreo"><span class="brand-copy"><strong>EL AJETREO</strong><small>SABOR EN MOVIMIENTO</small></span></a>
     <p>Sabor casero al ritmo de tu día.</p>
-    <div class="footer-links"><a href="#menu">Menú</a><a href="#combos">Combos</a><a href="#contacto">Contacto</a></div>
+    <div class="footer-links"><a href="#menu">Menú</a><a href="#combos">Combos</a><a href="#horarios">Horarios</a></div>
     <small class="copyright">© <span id="current-year"></span> El Ajetreo </small>
   </footer>
 
